@@ -40,11 +40,7 @@ This repo focuses exclusively on the **oracle layer**.
 
 Create a folder called `contracts` and add your **ValuationOracle.sol**:
 
-```text
-contracts/
-└─ ValuationOracle.sol
----
-
+```
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.28;
 
